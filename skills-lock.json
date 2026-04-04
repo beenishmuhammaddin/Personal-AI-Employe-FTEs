@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "tier": "platinum",
+  "skills": {
+    "browsing-with-playwright": {
+      "source": "bilalmk/todo_correct",
+      "sourceType": "github",
+      "computedHash": "f73daf75e38650c202e61f652a26578db157f8423e8bcf283bcd93b441641461",
+      "tier": "bronze"
+    },
+    "gmail-watcher": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Monitor Gmail for new important emails and create action files",
+      "tier": "silver"
+    },
+    "whatsapp-watcher": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Monitor WhatsApp Web for messages with keyword filtering",
+      "tier": "silver"
+    },
+    "linkedin-poster": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Automatically post updates to LinkedIn for business promotion",
+      "tier": "silver"
+    },
+    "linkedin-watcher": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Monitor LinkedIn messages and notifications",
+      "tier": "silver"
+    },
+    "email-mcp-server": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "MCP server for sending emails via Gmail API",
+      "tier": "silver"
+    },
+    "human-in-the-loop-approval": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "File-based HITL approval workflow for sensitive actions",
+      "tier": "silver"
+    },
+    "task-scheduler": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Schedule automated tasks using system schedulers",
+      "tier": "silver"
+    },
+    "odoo-accounting-mcp": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "MCP server for Odoo Community accounting integration",
+      "tier": "gold"
+    },
+    "weekly-ceo-briefing": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Automated weekly CEO briefing generator",
+      "tier": "gold"
+    },
+    "ralph-wiggum-loop": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Persistence loop to keep Qwen Code working until tasks complete",
+      "tier": "gold"
+    },
+    "linkedin-mcp-server": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "MCP server for full LinkedIn integration (posts, messages, connections)",
+      "tier": "gold"
+    },
+    "linkedin-integration": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Unified LinkedIn integration module combining all LinkedIn features",
+      "tier": "gold"
+    },
+    "cloud-deployment": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Deploy AI Employee to cloud VM for 24/7 always-on operation",
+      "tier": "platinum"
+    },
+    "vault-sync": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Git-based vault synchronization between Cloud and Local agents",
+      "tier": "platinum"
+    }
+  },
+  "tierProgress": {
+    "bronze": {
+      "required": 2,
+      "completed": 2,
+      "percent": 100
+    },
+    "silver": {
+      "required": 7,
+      "completed": 7,
+      "percent": 100
+    },
+    "gold": {
+      "required": 5,
+      "completed": 5,
+      "percent": 100
+    },
+    "platinum": {
+      "required": 2,
+      "completed": 2,
+      "percent": 100
+    }
+  },
+  "totalSkills": 16
+}

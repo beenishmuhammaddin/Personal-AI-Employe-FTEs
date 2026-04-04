@@ -1,0 +1,17 @@
+2026-04-05 00:10:37,678 - GmailWatcher - INFO - Running single check cycle
+2026-04-05 00:10:37,719 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-04-05 00:10:37,769 - GmailWatcher - INFO - Gmail service connected
+2026-04-05 00:10:39,383 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-04-05 00:10:41,538 - GmailWatcher - INFO - No new messages
+2026-04-05 01:06:15,709 - GmailWatcher - INFO - Loaded state: 0 previously processed messages
+2026-04-05 01:06:15,710 - GmailWatcher - INFO - Running single check cycle
+2026-04-05 01:06:15,724 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-04-05 01:06:15,748 - GmailWatcher - INFO - Gmail service connected
+2026-04-05 01:06:16,784 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-04-05 01:06:18,227 - GmailWatcher - INFO - No new messages
+2026-04-05 01:40:35,586 - GmailWatcher - INFO - Loaded state: 0 previously processed messages
+2026-04-05 01:40:35,586 - GmailWatcher - INFO - Running single check cycle
+2026-04-05 01:40:35,592 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-04-05 01:40:35,611 - GmailWatcher - INFO - Gmail service connected
+2026-04-05 01:40:38,958 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-04-05 01:40:41,536 - GmailWatcher - INFO - No new messages

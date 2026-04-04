@@ -1,0 +1,31 @@
+This is a test document for the AI Employee system.
+
+## Purpose
+
+This file tests the File System Watcher functionality.
+
+## Test Details
+
+- **Created:** 2026-02-28
+- **Test Type:** Bronze Tier Verification
+- **Expected Behavior:** File System Watcher should detect this file and create an action file in Needs_Action
+
+## Instructions
+
+1. Drop this file into the Inbox folder
+2. Run the filesystem_watcher.py script
+3. Verify an action file is created in Needs_Action
+4. Run the orchestrator to process the action file
+5. Verify the task is completed and moved to Done
+
+## Test Status
+
+- [ ] File dropped in Inbox
+- [ ] Watcher detected file
+- [ ] Action file created
+- [ ] Orchestrator processed task
+- [ ] Task moved to Done
+
+---
+
+*This is a test file for Bronze Tier verification*

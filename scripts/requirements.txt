@@ -1,0 +1,9 @@
+# AI Employee - Bronze Tier Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+watchdog>=3.0.0  # File system monitoring
+
+# Optional: For enhanced functionality
+# requests>=2.31.0  # HTTP requests for API calls
+# python-dotenv>=1.0.0  # Environment variable management

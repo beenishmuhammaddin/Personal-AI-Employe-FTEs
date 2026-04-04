@@ -1,0 +1,21 @@
+URGENT: Client Invoice Request
+
+From: John Smith (Client)
+Email: john.smith@example.com
+Phone: +1-555-0123
+
+Message:
+"Hi, I need an invoice for the consulting work you did last week. 
+The project was completed on Feb 25th. Please send it to my email.
+
+Project: Website Redesign
+Amount agreed: $2,500
+Due date: Net 15 days
+
+Thanks,
+John"
+
+Action Required:
+- Create invoice for $2,500
+- Send to john.smith@example.com
+- Mark as high priority

@@ -1,0 +1,11 @@
+2026-02-28 06:37:50,795 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-02-28 06:37:50,796 - FileSystemWatcher - INFO - Vault path: C:\Users\Hp\Documents\GitHub\Personal-AI-Employe-FTEs\AI_Employee_Vault
+2026-02-28 06:37:50,796 - FileSystemWatcher - INFO - Check interval: 30s
+2026-02-28 06:37:50,819 - FileSystemWatcher - INFO - Found 1 new item(s)
+2026-02-28 06:37:50,819 - FileSystemWatcher - INFO - Created action file: FILE_DROP_20260228_063750_TEST_FILE_001.txt.md
+2026-02-28 07:05:12,722 - FileSystemWatcher - INFO - Loaded state: 1 previously processed files
+2026-02-28 07:05:12,723 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-02-28 07:05:12,723 - FileSystemWatcher - INFO - Vault path: C:\Users\Hp\Documents\GitHub\Personal-AI-Employe-FTEs\AI_Employee_Vault
+2026-02-28 07:05:12,723 - FileSystemWatcher - INFO - Check interval: 30s
+2026-02-28 07:05:42,749 - FileSystemWatcher - INFO - Found 1 new item(s)
+2026-02-28 07:05:42,759 - FileSystemWatcher - INFO - Created action file: FILE_DROP_20260228_070542_client_invoice_request.txt.md

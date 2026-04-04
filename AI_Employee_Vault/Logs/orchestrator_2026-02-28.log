@@ -1,0 +1,16 @@
+2026-02-28 06:40:13,899 - Orchestrator - INFO - Starting Orchestrator
+2026-02-28 06:40:13,900 - Orchestrator - INFO - Vault path: C:\Users\Hp\Documents\GitHub\Personal-AI-Employe-FTEs\AI_Employee_Vault
+2026-02-28 06:40:13,900 - Orchestrator - INFO - Starting processing cycle
+2026-02-28 06:40:13,900 - Orchestrator - INFO - Processing 1 item(s) with Claude Code
+2026-02-28 06:40:13,902 - Orchestrator - WARNING - Claude Code not available, creating manual review plan
+2026-02-28 06:40:13,903 - Orchestrator - INFO - Created manual plan: MANUAL_PLAN_20260228_064013.md
+2026-02-28 06:40:13,905 - Orchestrator - INFO - Dashboard updated
+2026-02-28 06:40:13,905 - Orchestrator - INFO - Processing cycle complete
+2026-02-28 07:06:09,153 - Orchestrator - INFO - Starting Orchestrator
+2026-02-28 07:06:09,153 - Orchestrator - INFO - Vault path: C:\Users\Hp\Documents\GitHub\Personal-AI-Employe-FTEs\AI_Employee_Vault
+2026-02-28 07:06:09,153 - Orchestrator - INFO - Starting processing cycle
+2026-02-28 07:06:09,153 - Orchestrator - INFO - Processing 2 item(s) with Claude Code
+2026-02-28 07:06:09,155 - Orchestrator - WARNING - Claude Code not available, creating manual review plan
+2026-02-28 07:06:09,162 - Orchestrator - INFO - Created manual plan: MANUAL_PLAN_20260228_070609.md
+2026-02-28 07:06:09,164 - Orchestrator - INFO - Dashboard updated
+2026-02-28 07:06:09,164 - Orchestrator - INFO - Processing cycle complete
